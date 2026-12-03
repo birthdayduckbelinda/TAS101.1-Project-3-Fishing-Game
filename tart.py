@@ -1,4 +1,5 @@
 import pygame
+from entity import Entity
 
 tart_sprite = pygame.image.load('pecan tart.png') 
 
