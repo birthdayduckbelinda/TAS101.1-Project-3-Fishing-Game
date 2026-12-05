@@ -1,6 +1,6 @@
 from entity import Entity
 class MovingEntity(Entity):
-    vel_x
-    vel_y
+    vel_x = float
+    vel_y = float
     def tick():
         pass

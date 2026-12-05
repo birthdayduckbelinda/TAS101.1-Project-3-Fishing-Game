@@ -1,11 +1,9 @@
 import pygame
 from entity import Entity
 
-tart_sprite = pygame.image.load('pecan tart.png') 
+tart_sprite = pygame.image.load('tart.png') 
 
-class Tart: 
-    x: float
-    y: float
+class Tart(Entity):
     scale: float
 
     def __init__(self, x, y, scale):
